@@ -138,6 +138,8 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
 @media (max-width:700px){.tw:not(.nopin) table th:first-child,.tw table td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:6px 0 6px -6px rgba(11,31,58,.28)}.sched .tw table td:first-child{position:static;box-shadow:none}}
 #rost thead tr.h2{display:none}
 @media (min-width:900px){#rost,#rost thead,#rost tbody{display:block}#rost thead{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}#rost thead tr.h2{display:grid}#rost tr{display:grid;grid-template-columns:64px minmax(0,1fr) 120px 70px}#rost tbody{column-count:2;column-gap:48px}#rost tbody tr{break-inside:avoid}#rost tbody tr[hidden]{display:none}}
+@media (min-width:900px){ul.roster{column-count:2;column-gap:48px}ul.roster li{break-inside:avoid}}@media (min-width:1000px){.alm2{column-count:2;column-gap:22px}.alm2>.card{break-inside:avoid;margin-top:0;margin-bottom:22px}.alm2{margin-top:24px}}.ldg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;align-items:start}
+.nt p{max-width:100ch}.nt p+p{margin-top:8px}
 .lab+.story{border-top:0;margin-top:0;padding-top:2px}.lab+ul.roster{border-top:0}.pl .yr{font-style:normal;font-weight:600;color:#4A4F5A;font-size:13px;margin-left:8px}
 main .view{padding-top:0}
 
