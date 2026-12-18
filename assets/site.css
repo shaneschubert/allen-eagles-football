@@ -178,6 +178,7 @@ h2.sec{font-family:'Roboto Slab',serif;font-weight:900;color:#0B1F3A;font-size:2
 .sv-kpi b{display:block;font-family:'Roboto Slab',serif;font-size:40px;line-height:1.1;margin-top:6px}
 .sv-kpi .s{display:block;font-size:13px;opacity:.75;margin-top:4px}.sv-kpi .sv-spark{position:absolute;right:14px;bottom:14px;width:84px;height:26px}.sv-kpi .s{padding-right:90px}
 .sv-strip,.sv-col{width:100%;height:auto;display:block;min-width:720px;overflow:visible}.sv-col{min-width:460px}
+.sv-strip.ph,.sv-col.ph{min-width:0}.only-phone{display:none}@media (max-width:600px){.only-wide{display:none}.only-phone{display:block}}
 .sv-strip .g,.sv-col .g{stroke:#ECE9E2;stroke-width:1}.sv-strip .z,.sv-col .z{stroke:#9A968C;stroke-width:1}
 .sv-strip .ax,.sv-col .ax{font-size:11px;fill:#4A4F5A;text-anchor:end;font-variant-numeric:tabular-nums}
 .sv-strip .gx{font-size:12px;font-weight:700;fill:#14171F;text-anchor:middle}.sv-strip .gs{font-size:12px;font-weight:700;fill:#0B1F3A;text-anchor:middle;font-variant-numeric:tabular-nums}
