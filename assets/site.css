@@ -171,7 +171,7 @@ h2.sec{font-family:'Roboto Slab',serif;font-weight:900;color:#0B1F3A;font-size:2
 .wpsvg{width:100%;height:auto;display:block;margin-top:4px}.wpsvg .ax{font-size:10px;fill:#4A4F5A}
 
 .sv h2{margin-bottom:4px}.sv-h{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}.sv-h .lgd{margin:0}
-.sv-take{font-size:15px;color:#2A2F3A;margin:2px 0 12px;max-width:62ch}
+.sv-take{font-size:15px;color:#2A2F3A;margin:2px 0 12px;max-width:110ch}
 .sv-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:22px}
 .sv-kpi>div{background:#0B1F3A;color:#fff;border-radius:10px;padding:16px 18px 14px;border-bottom:4px solid #C8102E;position:relative;min-height:128px}
 .sv-kpi .l{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;opacity:.8}
