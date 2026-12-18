@@ -135,6 +135,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
 .card .lab{margin-top:6px}
 @media (max-width:640px){.leaders{grid-template-columns:repeat(2,minmax(0,1fr))}.ld{padding:9px 10px}.ld .v{font-size:23px}}
 @media (max-width:700px){.sched .tw{overflow:visible}.sched table,.sched tbody,.sched tr,.sched td{display:block;width:auto}.sched thead{display:none}.sched tr{padding:11px 0;border-bottom:1px solid #E2E0D8}.sched tr:last-child{border-bottom:0}.sched td{border:0!important;padding:1px 0!important;text-align:left!important;font-size:14px;color:#4A4F5A}.sched td:empty{display:none}.sched td:nth-child(2){font-size:17px;font-weight:700;color:#14171F;padding:3px 0!important}.sched td:nth-child(5){font-family:'Roboto Slab',serif;font-weight:800;font-size:17px;color:#0B1F3A;padding-top:3px!important}}
+@media (max-width:700px){.tw:not(.nopin) table th:first-child,.tw table td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:6px 0 6px -6px rgba(11,31,58,.28)}.sched .tw table td:first-child{position:static;box-shadow:none}}
 .lab+.story{border-top:0;margin-top:0;padding-top:2px}.lab+ul.roster{border-top:0}.pl .yr{font-style:normal;font-weight:600;color:#4A4F5A;font-size:13px;margin-left:8px}
 main .view{padding-top:0}
 
