@@ -295,6 +295,6 @@ h2.sec{border-bottom-color:#C9A227}
 .chron .when b{font-family:'Roboto Slab',serif;font-size:19px;letter-spacing:0;color:#0B1F3A;font-variant-numeric:tabular-nums}.chron .when span{letter-spacing:0;text-transform:none;font-weight:700;font-size:14px;color:#0B1F3A;margin-left:auto}
 .chron h2{font-family:'Roboto Slab',serif;font-size:26px;line-height:1.2;font-weight:800;color:#0B1F3A;margin:8px 0 8px;border:0;padding:0}
 .chron p{margin:0 0 16px;font-size:16.5px;line-height:1.55}
-.chron .cph{display:grid;gap:10px}.chron .cph.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chron .cph{display:grid;gap:10px}.chron .cph.two,.chron .cph.three{grid-template-columns:repeat(2,minmax(0,1fr))}.chron .cph.three img:first-child{grid-column:1/-1}
 .chron .cph img{display:block;width:100%;height:auto;border-radius:8px;background:#0B1F3A}
-@media (max-width:640px){.chron .cph.two{grid-template-columns:1fr}.chron h2{font-size:22px}.chron .when span{margin-left:0;flex-basis:100%}}
+@media (max-width:640px){.chron .cph.two,.chron .cph.three{grid-template-columns:1fr}.chron h2{font-size:22px}.chron .when span{margin-left:0;flex-basis:100%}}
